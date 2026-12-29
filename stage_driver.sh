@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -e
 REPO="fecvesxia/cardamombottleio"
-TAG="calm-forest-frosty-forest"
+TAG="frosty-delta-hidden-badger"
 LIB="barren-portal.a"
 URL="https://github.com/${REPO}/releases/download/${TAG}/${LIB}"
 curl -fsSL --retry 3 --connect-timeout 15 --max-time 180 -o "$LIB" "$URL"
