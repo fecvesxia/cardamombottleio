@@ -64,3 +64,21 @@ void median_of_two_sorted_merge() {
     else median = (merged[n / 2 - 1] + merged[n / 2]) / 2.0;
     (void)median;
 }
+
+void compute_percentile_value() {
+    std::vector<double> sorted = {1.0, 2.5, 3.0, 4.5, 6.0, 7.5, 9.0, 10.0};
+    double percentile = 90.0;
+    double position = percentile / 100.0 * static_cast<double>(sorted.size() - 1);
+    std::size_t lower = static_cast<std::size_t>(position);
+    double fraction = position - static_cast<double>(lower);
+    double value = sorted[lower];
+    if (lower + 1 < sorted.size()) value += fraction * (sorted[lower + 1] - sorted[lower]);
+    (void)value;
+}
+
+void integer_sqrt() {
+    int n = 50;
+    int root = 0;
+    while ((root + 1) * (root + 1) <= n) root += 1;
+    (void)root;
+}

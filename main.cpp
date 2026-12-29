@@ -10,6 +10,8 @@ int main() {
     sort_with_heap_sort();
     extract_rightmost_zero_bit();
     median_of_two_sorted_merge();
+    compute_percentile_value();
+    integer_sqrt();
     noble_grove();
     eager_harbor();
     mellow_canyon();
