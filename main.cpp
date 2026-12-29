@@ -12,6 +12,8 @@ int main() {
     median_of_two_sorted_merge();
     compute_percentile_value();
     integer_sqrt();
+    scale_points_from_origin();
+    bucket_sort_fixed_bins();
     noble_grove();
     eager_harbor();
     mellow_canyon();

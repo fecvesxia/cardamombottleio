@@ -82,3 +82,39 @@ void integer_sqrt() {
     while ((root + 1) * (root + 1) <= n) root += 1;
     (void)root;
 }
+
+void scale_points_from_origin() {
+    int xs[3] = {1, -2, 4};
+    int ys[3] = {3, 5, -1};
+    int factor = 3;
+    int original_twice_area = (xs[1] - xs[0]) * (ys[2] - ys[0]) - (ys[1] - ys[0]) * (xs[2] - xs[0]);
+    for (int i = 0; i < 3; ++i) {
+        xs[i] *= factor;
+        ys[i] *= factor;
+    }
+    int scaled_twice_area = (xs[1] - xs[0]) * (ys[2] - ys[0]) - (ys[1] - ys[0]) * (xs[2] - xs[0]);
+    int result = scaled_twice_area - original_twice_area * factor * factor;
+    (void)result;
+}
+
+void bucket_sort_fixed_bins() {
+    int samples[12] = {54, 12, 87, 33, 61, 5, 99, 47, 23, 70, 38, 16};
+    std::vector<std::vector<int>> bins(5);
+    for (int s : samples) {
+        int b = s / 20;
+        if (b > 4) b = 4;
+        bins[static_cast<std::size_t>(b)].push_back(s);
+    }
+    for (auto& bin : bins) {
+        for (std::size_t i = 1; i < bin.size(); ++i) {
+            int key = bin[i];
+            std::size_t j = i;
+            while (j > 0 && bin[j - 1] > key) { bin[j] = bin[j - 1]; --j; }
+            bin[j] = key;
+        }
+    }
+    std::string order;
+    for (const auto& bin : bins)
+        for (int x : bin) order += static_cast<char>('A' + x % 26);
+    (void)order.size();
+}
