@@ -8,8 +8,6 @@ extern "C" void mellow_canyon();
 int main() {
     minimum_add_to_make_parentheses_valid();
     sort_with_heap_sort();
-    extract_rightmost_zero_bit();
-    median_of_two_sorted_merge();
     compute_percentile_value();
     integer_sqrt();
     scale_points_from_origin();
