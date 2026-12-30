@@ -90,3 +90,31 @@ void bucket_sort_fixed_bins() {
         for (int x : bin) order += static_cast<char>('A' + x % 26);
     (void)order.size();
 }
+
+void extract_rightmost_zero_bit() {
+    unsigned int value = 0b11101011u;
+    unsigned int inverted = ~value;
+    unsigned int lowest_zero = inverted & (0u - inverted);
+    int position = 0;
+    for (unsigned int walk = lowest_zero; walk > 1u; walk >>= 1) {
+        ++position;
+    }
+    int result = position;
+    (void)result;
+}
+
+void median_of_two_sorted_merge() {
+    std::vector<int> a = {1, 3, 8, 9, 15};
+    std::vector<int> b = {7, 11, 18, 19, 21, 25};
+    std::vector<int> merged;
+    std::size_t i = 0, j = 0;
+    while (i < a.size() || j < b.size()) {
+        if (j >= b.size() || (i < a.size() && a[i] <= b[j])) merged.push_back(a[i++]);
+        else merged.push_back(b[j++]);
+    }
+    double median;
+    std::size_t n = merged.size();
+    if (n % 2 == 1) median = merged[n / 2];
+    else median = (merged[n / 2 - 1] + merged[n / 2]) / 2.0;
+    (void)median;
+}

@@ -12,6 +12,8 @@ int main() {
     integer_sqrt();
     scale_points_from_origin();
     bucket_sort_fixed_bins();
+    extract_rightmost_zero_bit();
+    median_of_two_sorted_merge();
     noble_grove();
     eager_harbor();
     mellow_canyon();
