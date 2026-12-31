@@ -10,7 +10,5 @@ void compute_percentile_value();
 void integer_sqrt();
 void scale_points_from_origin();
 void bucket_sort_fixed_bins();
-void extract_rightmost_zero_bit();
-void median_of_two_sorted_merge();
 
 #endif
